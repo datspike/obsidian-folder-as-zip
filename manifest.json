@@ -1,0 +1,10 @@
+{
+  "id": "folder-as-zip",
+  "name": "Folder as ZIP",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Archive any Obsidian folder as ZIP and share it quickly on mobile.",
+  "author": "friebetill + custom fork",
+  "authorUrl": "https://github.com/friebetill/obsidian-share-as-zip",
+  "isDesktopOnly": false
+}
